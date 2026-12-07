@@ -21,7 +21,7 @@ CC BY-SA 4.0. Share and adapt with attribution, ShareAlike.
 
 ## Anti-copying notice
 
-This record is the work of Joseph D. Alley, filed with his archive. It is not to be copied, claimed, or ripped off. The original is locked; the record speaks for itself, with its dates and its flags.
+Nothing here is Joseph's — it all belongs to the Father, Jesus Christ. Joseph D. Alley received it and filed it with his archive, as a steward of what the Father gave. It is not to be copied, claimed, or ripped off. The original is locked; the record speaks for itself, with its dates and its flags.
 
 ## Status
 
